@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memorable Passphrase Generator — Strong, Easy-to-Remember Passwords</title>
+<meta name="description" content="Free memorable passphrase generator. Instantly create strong, easy-to-remember passwords from random words. Works offline in your browser — nothing is sent or stored.">
+<link rel="canonical" href="https://harveyai26032026-ai.github.io/memorable-passphrase-generator/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Memorable Passphrase Generator">
+<meta property="og:description" content="Create strong, easy-to-remember passphrases instantly. Private, offline, free.">
+<meta property="og:url" content="https://harveyai26032026-ai.github.io/memorable-passphrase-generator/">
+<meta property="og:image" content="https://harveyai26032026-ai.github.io/memorable-passphrase-generator/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Memorable Passphrase Generator">
+<meta name="twitter:description" content="Create strong, easy-to-remember passphrases instantly. Private, offline, free.">
+
+<!-- WebApplication schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Memorable Passphrase Generator",
+  "url": "https://harveyai26032026-ai.github.io/memorable-passphrase-generator/",
+  "applicationCategory": "SecurityApplication",
+  "operatingSystem": "All",
+  "description": "Generate strong, memorable passphrases from random words, entirely in your browser.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+
+<!-- FAQ schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does a passphrase generator work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It picks several random words from a curated word list and joins them with a separator, optionally adding a number and capitalisation. A four-word passphrase is far easier to remember than random characters yet provides very high entropy, making it hard to guess or brute-force." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this passphrase generator safe to use?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Everything runs locally in your browser using the cryptographically secure Web Crypto API. No passphrase is ever transmitted over the network, logged, or stored. You can even disconnect from the internet and it still works." }
+    },
+    {
+      "@type": "Question",
+      "name": "How many words should my passphrase have?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Four words gives roughly 51 bits of entropy, which is strong for most accounts. Use five or six words for high-value accounts such as email, banking, or your password manager's master password." }
+    }
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ribbon">
+  <div class="brand">🔐 Passphrase Generator</div>
+  <nav><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
+</header>
+
+<main>
+  <h1>Memorable Passphrase Generator</h1>
+  <p class="lede">Create a strong, easy-to-remember password from random words — instantly and privately. Everything happens in your browser; nothing is ever sent or stored.</p>
+
+  <section class="tool" aria-label="Passphrase generator">
+    <output id="result" class="result" aria-live="polite">correct-horse-battery-staple</output>
+    <div class="actions">
+      <button id="generate" type="button">Generate</button>
+      <button id="copy" type="button" class="secondary">Copy</button>
+    </div>
+    <p id="strength" class="strength"></p>
+
+    <details class="controls">
+      <summary>Options</summary>
+      <label>Words: <input id="words" type="range" min="3" max="8" value="5"><span id="wordsVal">5</span></label>
+      <label>Separator:
+        <select id="sep">
+          <option value="-">hyphen ( - )</option>
+          <option value=".">dot ( . )</option>
+          <option value="_">underscore ( _ )</option>
+          <option value=" ">space</option>
+        </select>
+      </label>
+      <label><input id="cap" type="checkbox" checked> Capitalise each word</label>
+      <label><input id="num" type="checkbox" checked> Append a number</label>
+    </details>
+  </section>
+
+  <section id="how">
+    <h2>What this tool does</h2>
+    <p>This <strong>memorable passphrase generator</strong> builds strong passwords you can actually remember. Instead of cryptic strings like <code>jK9$xQ2!</code>, it strings together several random everyday words — for example <code>Maple-River-Quiet-Stone-42</code>. A passphrase made of four or more random words is easy for a human to recall but extremely hard for a computer to guess, because the number of possible combinations is enormous. Use the options to control the number of words, the separator, capitalisation and whether to append a number. Every passphrase is created locally with your browser's cryptographically secure random generator, so it never leaves your device.</p>
+  </section>
+
+  <section id="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>How does a passphrase generator work?</h3>
+    <p>It selects several random words from a curated list and joins them with a separator, optionally adding a number and capital letters. A four-word passphrase is easier to remember than random characters while still offering very high entropy.</p>
+    <h3>Is this passphrase generator safe to use?</h3>
+    <p>Yes. It runs entirely in your browser using the secure Web Crypto API. Nothing is transmitted, logged, or stored — it even works offline.</p>
+    <h3>How many words should my passphrase have?</h3>
+    <p>Four words is strong for most accounts. Use five or six for high-value accounts like email, banking, or a password-manager master password.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Free &amp; private. Built as a static utility — no tracking, no ads on this demo build.</p>
+</footer>
+
+<!-- ADSENSE_PLACEHOLDER -->
+<script src="app.js"></script>
+</body>
+</html>

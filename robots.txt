@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harveyai26032026-ai.github.io/memorable-passphrase-generator/sitemap.xml
